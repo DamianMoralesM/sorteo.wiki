@@ -1,0 +1,1 @@
+Hice mockpus de las primeras paginas de como sería la vista para los usuarios no  comerciales que solo quieren ver info de los productos a sortear
